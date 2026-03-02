@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Floating outline animation */
+#floating-outline {
+    transition: top 300ms ease-out, left 300ms ease-out, width 300ms ease-out, height 300ms ease-out, opacity 200ms ease-out;
+}
+
+/* Disable transitions for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    #floating-outline {
+        transition: none !important;
+    }
+}
